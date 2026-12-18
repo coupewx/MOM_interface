@@ -2,7 +2,7 @@
   path = MOM6
   url = https://github.com/coupewx/MOM6-UVphyto.git
   fxDONOTUSEurl = https://github.com/NCAR/MOM6.git
-    fxtag = cesm_3_0_alpha11a_uvphyto
+    fxtag = 93cb3f7ce20dc50c95a7a896e514f0edab2794ab
     fxrequired = AlwaysRequired
 
 [submodule "stochastic_physics"]
@@ -16,6 +16,6 @@
   path = externals/MARBL
   url = https://github.com/coupewx/MARBL.git
   fxDONOTUSEurl = https://github.com/marbl-ecosys/MARBL.git
-    fxtag = cesm_3_0_alpha11a_uvphyto
+    fxtag = 7fb97474a5ed9ca91d1835e5245d21734e32f0e2
     fxrequired = AlwaysRequired
 

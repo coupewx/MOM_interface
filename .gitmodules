@@ -1,8 +1,8 @@
 [submodule "MOM6"]
   path = MOM6
-  url = https://github.com/NCAR/MOM6.git
+  url = https://github.com/coupewx/MOM6-UVphyto.git
   fxDONOTUSEurl = https://github.com/NCAR/MOM6.git
-    fxtag = dev/ncar_260909
+    fxtag = cesm_3_0_alpha11a_uvphyto
     fxrequired = AlwaysRequired
 
 [submodule "stochastic_physics"]
@@ -14,8 +14,8 @@
 
 [submodule "MARBL"]
   path = externals/MARBL
-  url = https://github.com/marbl-ecosys/MARBL.git
+  url = https://github.com/coupewx/MARBL.git
   fxDONOTUSEurl = https://github.com/marbl-ecosys/MARBL.git
-    fxtag = marbl0.50.3
+    fxtag = cesm_3_0_alpha11a_uvphyto
     fxrequired = AlwaysRequired
 
